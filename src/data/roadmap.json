@@ -1,0 +1,1465 @@
+[
+ {
+  "n": 3,
+  "title": "Programming foundations",
+  "summary": "Python mastery, OOP, file handling, Git, problem-solving and mathematics.",
+  "tagline": "Build your programming base",
+  "intro": [
+   "Your first priority is to become comfortable writing Python without depending on tutorials for every small task."
+  ],
+  "skills": [
+   {
+    "name": "Python fundamentals and advanced Python basics",
+    "note": "",
+    "topics": [
+     {
+      "id": "s3-1-1",
+      "t": "Variables, data types and operators"
+     },
+     {
+      "id": "s3-1-2",
+      "t": "Conditions and loops"
+     },
+     {
+      "id": "s3-1-3",
+      "t": "Strings, lists, tuples, sets and dictionaries"
+     },
+     {
+      "id": "s3-1-4",
+      "t": "Functions and parameters"
+     },
+     {
+      "id": "s3-1-5",
+      "t": "List comprehensions"
+     },
+     {
+      "id": "s3-1-6",
+      "t": "Lambda, map, filter and enumerate"
+     },
+     {
+      "id": "s3-1-7",
+      "t": "Exception handling"
+     },
+     {
+      "id": "s3-1-8",
+      "t": "File handling: TXT, CSV and JSON"
+     },
+     {
+      "id": "s3-1-9",
+      "t": "Modules and packages"
+     }
+    ],
+    "id": "s3-1"
+   },
+   {
+    "name": "Object-Oriented Programming",
+    "note": "",
+    "topics": [
+     {
+      "id": "s3-2-1",
+      "t": "Classes and objects"
+     },
+     {
+      "id": "s3-2-2",
+      "t": "Constructors (__init__)"
+     },
+     {
+      "id": "s3-2-3",
+      "t": "Instance and class variables"
+     },
+     {
+      "id": "s3-2-4",
+      "t": "Encapsulation"
+     },
+     {
+      "id": "s3-2-5",
+      "t": "Inheritance"
+     },
+     {
+      "id": "s3-2-6",
+      "t": "Polymorphism"
+     },
+     {
+      "id": "s3-2-7",
+      "t": "Abstraction"
+     },
+     {
+      "id": "s3-2-8",
+      "t": "Method overriding"
+     },
+     {
+      "id": "s3-2-9",
+      "t": "Class methods and static methods"
+     },
+     {
+      "id": "s3-2-10",
+      "t": "Properties and setters"
+     },
+     {
+      "id": "s3-2-11",
+      "t": "Method Resolution Order (MRO)"
+     }
+    ],
+    "id": "s3-2"
+   },
+   {
+    "name": "Developer tools",
+    "note": "",
+    "topics": [
+     {
+      "id": "s3-3-1",
+      "t": "VS Code"
+     },
+     {
+      "id": "s3-3-2",
+      "t": "Jupyter Notebook"
+     },
+     {
+      "id": "s3-3-3",
+      "t": "Google Colab"
+     },
+     {
+      "id": "s3-3-4",
+      "t": "Git and GitHub"
+     },
+     {
+      "id": "s3-3-5",
+      "t": "Git commands: add, commit, push, pull"
+     },
+     {
+      "id": "s3-3-6",
+      "t": "Virtual environments and pip"
+     },
+     {
+      "id": "s3-3-7",
+      "t": "Basic terminal commands"
+     }
+    ],
+    "id": "s3-3"
+   },
+   {
+    "name": "Mathematics and problem-solving",
+    "note": "",
+    "topics": [
+     {
+      "id": "s3-4-1",
+      "t": "Basic linear algebra"
+     },
+     {
+      "id": "s3-4-2",
+      "t": "Vectors and matrices"
+     },
+     {
+      "id": "s3-4-3",
+      "t": "Mean, median and mode"
+     },
+     {
+      "id": "s3-4-4",
+      "t": "Variance and standard deviation"
+     },
+     {
+      "id": "s3-4-5",
+      "t": "Probability fundamentals"
+     },
+     {
+      "id": "s3-4-6",
+      "t": "Basic functions and graphs"
+     },
+     {
+      "id": "s3-4-7",
+      "t": "Python logic and problem-solving exercises"
+     }
+    ],
+    "id": "s3-4"
+   }
+  ],
+  "targets": [
+   "Write Python programs independently.",
+   "Understand OOP and file handling.",
+   "Upload your code to GitHub.",
+   "Be comfortable working with notebooks.",
+   "Complete small Python applications without copying complete solutions."
+  ],
+  "milestone": ""
+ },
+ {
+  "n": 4,
+  "title": "Data science and machine learning",
+  "summary": "NumPy, Pandas, visualization, statistics, data preprocessing and classical ML.",
+  "tagline": "",
+  "intro": [
+   "This semester moves you from general programming into working with real datasets."
+  ],
+  "skills": [
+   {
+    "name": "Python for data science",
+    "note": "",
+    "topics": [
+     {
+      "id": "s4-1-1",
+      "t": "NumPy arrays"
+     },
+     {
+      "id": "s4-1-2",
+      "t": "Array indexing and slicing"
+     },
+     {
+      "id": "s4-1-3",
+      "t": "Broadcasting"
+     },
+     {
+      "id": "s4-1-4",
+      "t": "Pandas Series and DataFrames"
+     },
+     {
+      "id": "s4-1-5",
+      "t": "Reading CSV, Excel and JSON"
+     },
+     {
+      "id": "s4-1-6",
+      "t": "Filtering and sorting"
+     },
+     {
+      "id": "s4-1-7",
+      "t": "Missing values"
+     },
+     {
+      "id": "s4-1-8",
+      "t": "Duplicate handling"
+     },
+     {
+      "id": "s4-1-9",
+      "t": "Data cleaning and transformation"
+     }
+    ],
+    "id": "s4-1"
+   },
+   {
+    "name": "Data visualization",
+    "note": "",
+    "topics": [
+     {
+      "id": "s4-2-1",
+      "t": "Matplotlib"
+     },
+     {
+      "id": "s4-2-2",
+      "t": "Seaborn"
+     },
+     {
+      "id": "s4-2-3",
+      "t": "Line charts"
+     },
+     {
+      "id": "s4-2-4",
+      "t": "Bar charts"
+     },
+     {
+      "id": "s4-2-5",
+      "t": "Histograms"
+     },
+     {
+      "id": "s4-2-6",
+      "t": "Scatter plots"
+     },
+     {
+      "id": "s4-2-7",
+      "t": "Heatmaps"
+     },
+     {
+      "id": "s4-2-8",
+      "t": "Correlation analysis"
+     },
+     {
+      "id": "s4-2-9",
+      "t": "Exploratory Data Analysis (EDA)"
+     }
+    ],
+    "id": "s4-2"
+   },
+   {
+    "name": "Statistics and mathematics for ML",
+    "note": "",
+    "topics": [
+     {
+      "id": "s4-3-1",
+      "t": "Descriptive and inferential statistics"
+     },
+     {
+      "id": "s4-3-2",
+      "t": "Probability distributions"
+     },
+     {
+      "id": "s4-3-3",
+      "t": "Conditional probability"
+     },
+     {
+      "id": "s4-3-4",
+      "t": "Bayes' theorem"
+     },
+     {
+      "id": "s4-3-5",
+      "t": "Correlation and covariance"
+     },
+     {
+      "id": "s4-3-6",
+      "t": "Linear algebra: vectors, matrices and operations"
+     },
+     {
+      "id": "s4-3-7",
+      "t": "Derivatives and gradients"
+     },
+     {
+      "id": "s4-3-8",
+      "t": "Basic calculus for optimization"
+     }
+    ],
+    "id": "s4-3"
+   },
+   {
+    "name": "Machine learning",
+    "note": "Start with Scikit-learn.",
+    "topics": [
+     {
+      "id": "s4-4-1",
+      "t": "What is machine learning?"
+     },
+     {
+      "id": "s4-4-2",
+      "t": "Supervised vs unsupervised learning"
+     },
+     {
+      "id": "s4-4-3",
+      "t": "Regression"
+     },
+     {
+      "id": "s4-4-4",
+      "t": "Linear regression"
+     },
+     {
+      "id": "s4-4-5",
+      "t": "Logistic regression"
+     },
+     {
+      "id": "s4-4-6",
+      "t": "Decision trees"
+     },
+     {
+      "id": "s4-4-7",
+      "t": "Random forests"
+     },
+     {
+      "id": "s4-4-8",
+      "t": "K-Nearest Neighbors"
+     },
+     {
+      "id": "s4-4-9",
+      "t": "Support Vector Machines"
+     },
+     {
+      "id": "s4-4-10",
+      "t": "K-Means clustering"
+     },
+     {
+      "id": "s4-4-11",
+      "t": "Train/test split"
+     },
+     {
+      "id": "s4-4-12",
+      "t": "Feature scaling"
+     },
+     {
+      "id": "s4-4-13",
+      "t": "Model evaluation"
+     },
+     {
+      "id": "s4-4-14",
+      "t": "Overfitting and underfitting"
+     },
+     {
+      "id": "s4-4-15",
+      "t": "Cross-validation"
+     },
+     {
+      "id": "s4-4-16",
+      "t": "Feature engineering"
+     }
+    ],
+    "id": "s4-4"
+   }
+  ],
+  "targets": [
+   "Take a raw dataset and prepare it.",
+   "Perform EDA and visualize data.",
+   "Train and evaluate basic ML models.",
+   "Understand which ML algorithm to use and why.",
+   "Have a GitHub repository containing ML experiments."
+  ],
+  "milestone": "Start applying for beginner-level Python, data analysis and ML internships when you can demonstrate these skills through completed work."
+ },
+ {
+  "n": 5,
+  "title": "Deep learning and NLP",
+  "summary": "Neural networks, PyTorch, computer vision basics, NLP and Transformers.",
+  "tagline": "",
+  "intro": [
+   "Now you will understand how modern AI models learn patterns from data."
+  ],
+  "skills": [
+   {
+    "name": "Deep learning fundamentals",
+    "note": "",
+    "topics": [
+     {
+      "id": "s5-1-1",
+      "t": "What are neural networks?"
+     },
+     {
+      "id": "s5-1-2",
+      "t": "Artificial neurons"
+     },
+     {
+      "id": "s5-1-3",
+      "t": "Input, hidden and output layers"
+     },
+     {
+      "id": "s5-1-4",
+      "t": "Weights and biases"
+     },
+     {
+      "id": "s5-1-5",
+      "t": "Activation functions"
+     },
+     {
+      "id": "s5-1-6",
+      "t": "Forward propagation"
+     },
+     {
+      "id": "s5-1-7",
+      "t": "Loss functions"
+     },
+     {
+      "id": "s5-1-8",
+      "t": "Backpropagation"
+     },
+     {
+      "id": "s5-1-9",
+      "t": "Gradient descent"
+     },
+     {
+      "id": "s5-1-10",
+      "t": "Learning rate"
+     },
+     {
+      "id": "s5-1-11",
+      "t": "Epochs and batches"
+     },
+     {
+      "id": "s5-1-12",
+      "t": "Optimizers"
+     }
+    ],
+    "id": "s5-1"
+   },
+   {
+    "name": "PyTorch",
+    "note": "",
+    "topics": [
+     {
+      "id": "s5-2-1",
+      "t": "Tensors"
+     },
+     {
+      "id": "s5-2-2",
+      "t": "Tensor operations"
+     },
+     {
+      "id": "s5-2-3",
+      "t": "Autograd"
+     },
+     {
+      "id": "s5-2-4",
+      "t": "Building neural networks"
+     },
+     {
+      "id": "s5-2-5",
+      "t": "Creating datasets and dataloaders"
+     },
+     {
+      "id": "s5-2-6",
+      "t": "Training loops"
+     },
+     {
+      "id": "s5-2-7",
+      "t": "Loss and optimizers"
+     },
+     {
+      "id": "s5-2-8",
+      "t": "Saving and loading models"
+     },
+     {
+      "id": "s5-2-9",
+      "t": "GPU training"
+     }
+    ],
+    "id": "s5-2"
+   },
+   {
+    "name": "Computer vision basics",
+    "note": "",
+    "topics": [
+     {
+      "id": "s5-3-1",
+      "t": "Image representation"
+     },
+     {
+      "id": "s5-3-2",
+      "t": "Image preprocessing"
+     },
+     {
+      "id": "s5-3-3",
+      "t": "Convolutional Neural Networks (CNNs)"
+     },
+     {
+      "id": "s5-3-4",
+      "t": "Pooling"
+     },
+     {
+      "id": "s5-3-5",
+      "t": "Image classification"
+     },
+     {
+      "id": "s5-3-6",
+      "t": "Transfer learning"
+     },
+     {
+      "id": "s5-3-7",
+      "t": "Pretrained vision models"
+     }
+    ],
+    "id": "s5-3"
+   },
+   {
+    "name": "Natural Language Processing (NLP)",
+    "note": "",
+    "topics": [
+     {
+      "id": "s5-4-1",
+      "t": "Text preprocessing"
+     },
+     {
+      "id": "s5-4-2",
+      "t": "Tokenization"
+     },
+     {
+      "id": "s5-4-3",
+      "t": "Stemming and lemmatization"
+     },
+     {
+      "id": "s5-4-4",
+      "t": "Stop words"
+     },
+     {
+      "id": "s5-4-5",
+      "t": "Bag of Words"
+     },
+     {
+      "id": "s5-4-6",
+      "t": "TF-IDF"
+     },
+     {
+      "id": "s5-4-7",
+      "t": "Word embeddings"
+     },
+     {
+      "id": "s5-4-8",
+      "t": "Word2Vec"
+     },
+     {
+      "id": "s5-4-9",
+      "t": "Sequence models: RNN and LSTM concepts"
+     },
+     {
+      "id": "s5-4-10",
+      "t": "Attention mechanism"
+     },
+     {
+      "id": "s5-4-11",
+      "t": "Transformer architecture"
+     }
+    ],
+    "id": "s5-4"
+   },
+   {
+    "name": "Hugging Face introduction",
+    "note": "",
+    "topics": [
+     {
+      "id": "s5-5-1",
+      "t": "Hugging Face ecosystem"
+     },
+     {
+      "id": "s5-5-2",
+      "t": "Model Hub"
+     },
+     {
+      "id": "s5-5-3",
+      "t": "Tokenizers"
+     },
+     {
+      "id": "s5-5-4",
+      "t": "Pipelines"
+     },
+     {
+      "id": "s5-5-5",
+      "t": "Loading pretrained models"
+     },
+     {
+      "id": "s5-5-6",
+      "t": "Running inference"
+     },
+     {
+      "id": "s5-5-7",
+      "t": "Understanding model cards"
+     }
+    ],
+    "id": "s5-5"
+   }
+  ],
+  "targets": [
+   "Build and train neural networks.",
+   "Understand how NLP models process text.",
+   "Use pretrained models.",
+   "Understand the Transformer architecture.",
+   "Be ready to work with modern LLMs."
+  ],
+  "milestone": ""
+ },
+ {
+  "n": 6,
+  "title": "LLM application engineering",
+  "summary": "LLMs, APIs, prompt engineering, embeddings, vector databases and RAG.",
+  "tagline": "",
+  "intro": [
+   "This is where you start building applications similar to those used in modern AI products."
+  ],
+  "skills": [
+   {
+    "name": "LLM fundamentals",
+    "note": "",
+    "topics": [
+     {
+      "id": "s6-1-1",
+      "t": "What are Large Language Models?"
+     },
+     {
+      "id": "s6-1-2",
+      "t": "How LLMs work at a high level"
+     },
+     {
+      "id": "s6-1-3",
+      "t": "Tokens and tokenization"
+     },
+     {
+      "id": "s6-1-4",
+      "t": "Context windows"
+     },
+     {
+      "id": "s6-1-5",
+      "t": "Temperature and model parameters"
+     },
+     {
+      "id": "s6-1-6",
+      "t": "Pretraining and instruction tuning"
+     },
+     {
+      "id": "s6-1-7",
+      "t": "Open-source vs closed-source models"
+     },
+     {
+      "id": "s6-1-8",
+      "t": "Model limitations and hallucinations"
+     }
+    ],
+    "id": "s6-1"
+   },
+   {
+    "name": "Prompt engineering",
+    "note": "",
+    "topics": [
+     {
+      "id": "s6-2-1",
+      "t": "Zero-shot prompting"
+     },
+     {
+      "id": "s6-2-2",
+      "t": "Few-shot prompting"
+     },
+     {
+      "id": "s6-2-3",
+      "t": "Role prompting"
+     },
+     {
+      "id": "s6-2-4",
+      "t": "Context-based prompting"
+     },
+     {
+      "id": "s6-2-5",
+      "t": "Structured output"
+     },
+     {
+      "id": "s6-2-6",
+      "t": "JSON responses"
+     },
+     {
+      "id": "s6-2-7",
+      "t": "Prompt templates"
+     },
+     {
+      "id": "s6-2-8",
+      "t": "Prompt chaining"
+     },
+     {
+      "id": "s6-2-9",
+      "t": "Output validation"
+     },
+     {
+      "id": "s6-2-10",
+      "t": "Basic prompt evaluation"
+     }
+    ],
+    "id": "s6-2"
+   },
+   {
+    "name": "Working with LLM APIs",
+    "note": "",
+    "topics": [
+     {
+      "id": "s6-3-1",
+      "t": "API fundamentals"
+     },
+     {
+      "id": "s6-3-2",
+      "t": "API keys and environment variables"
+     },
+     {
+      "id": "s6-3-3",
+      "t": "Making API requests"
+     },
+     {
+      "id": "s6-3-4",
+      "t": "OpenAI API or other model-provider APIs"
+     },
+     {
+      "id": "s6-3-5",
+      "t": "Google Gemini API"
+     },
+     {
+      "id": "s6-3-6",
+      "t": "Streaming responses"
+     },
+     {
+      "id": "s6-3-7",
+      "t": "Error handling"
+     },
+     {
+      "id": "s6-3-8",
+      "t": "Rate limits"
+     },
+     {
+      "id": "s6-3-9",
+      "t": "Cost and token usage"
+     }
+    ],
+    "id": "s6-3"
+   },
+   {
+    "name": "Backend development",
+    "note": "Learn enough backend engineering to turn AI code into applications.",
+    "topics": [
+     {
+      "id": "s6-4-1",
+      "t": "HTTP and REST APIs"
+     },
+     {
+      "id": "s6-4-2",
+      "t": "FastAPI"
+     },
+     {
+      "id": "s6-4-3",
+      "t": "GET and POST requests"
+     },
+     {
+      "id": "s6-4-4",
+      "t": "Request and response models"
+     },
+     {
+      "id": "s6-4-5",
+      "t": "Pydantic"
+     },
+     {
+      "id": "s6-4-6",
+      "t": "Authentication basics"
+     },
+     {
+      "id": "s6-4-7",
+      "t": "Database fundamentals"
+     },
+     {
+      "id": "s6-4-8",
+      "t": "SQL"
+     },
+     {
+      "id": "s6-4-9",
+      "t": "SQLite and PostgreSQL"
+     },
+     {
+      "id": "s6-4-10",
+      "t": "Connecting AI models to APIs"
+     }
+    ],
+    "id": "s6-4"
+   },
+   {
+    "name": "Embeddings and vector databases",
+    "note": "",
+    "topics": [
+     {
+      "id": "s6-5-1",
+      "t": "What are embeddings?"
+     },
+     {
+      "id": "s6-5-2",
+      "t": "Semantic similarity"
+     },
+     {
+      "id": "s6-5-3",
+      "t": "Cosine similarity"
+     },
+     {
+      "id": "s6-5-4",
+      "t": "Vector search"
+     },
+     {
+      "id": "s6-5-5",
+      "t": "Chunking strategies"
+     },
+     {
+      "id": "s6-5-6",
+      "t": "Metadata"
+     },
+     {
+      "id": "s6-5-7",
+      "t": "Vector databases"
+     },
+     {
+      "id": "s6-5-8",
+      "t": "FAISS"
+     },
+     {
+      "id": "s6-5-9",
+      "t": "ChromaDB"
+     },
+     {
+      "id": "s6-5-10",
+      "t": "Similarity search"
+     }
+    ],
+    "id": "s6-5"
+   },
+   {
+    "name": "Retrieval-Augmented Generation (RAG)",
+    "note": "",
+    "topics": [
+     {
+      "id": "s6-6-1",
+      "t": "What is RAG?"
+     },
+     {
+      "id": "s6-6-2",
+      "t": "RAG architecture"
+     },
+     {
+      "id": "s6-6-3",
+      "t": "Document loading"
+     },
+     {
+      "id": "s6-6-4",
+      "t": "Text splitting"
+     },
+     {
+      "id": "s6-6-5",
+      "t": "Embedding generation"
+     },
+     {
+      "id": "s6-6-6",
+      "t": "Vector storage"
+     },
+     {
+      "id": "s6-6-7",
+      "t": "Retrieval"
+     },
+     {
+      "id": "s6-6-8",
+      "t": "Context injection"
+     },
+     {
+      "id": "s6-6-9",
+      "t": "Answer generation"
+     },
+     {
+      "id": "s6-6-10",
+      "t": "Source citations"
+     },
+     {
+      "id": "s6-6-11",
+      "t": "Retrieval quality"
+     },
+     {
+      "id": "s6-6-12",
+      "t": "RAG evaluation basics"
+     }
+    ],
+    "id": "s6-6"
+   }
+  ],
+  "targets": [
+   "Build an LLM-powered application.",
+   "Create a chatbot that answers questions from documents.",
+   "Connect LLMs to APIs and databases.",
+   "Understand and implement a complete RAG pipeline.",
+   "Deploy a basic AI application."
+  ],
+  "milestone": "This is a good point to start targeting junior AI application developer and LLM application internships, provided you have working projects to demonstrate."
+ },
+ {
+  "n": 7,
+  "title": "Advanced AI engineering",
+  "summary": "AI agents, workflows, tool calling, evaluation, fine-tuning and production systems.",
+  "tagline": "",
+  "intro": [
+   "Now move from applications that simply answer questions to applications that can reason through tasks, use tools and execute workflows."
+  ],
+  "skills": [
+   {
+    "name": "AI agents",
+    "note": "",
+    "topics": [
+     {
+      "id": "s7-1-1",
+      "t": "What are AI agents?"
+     },
+     {
+      "id": "s7-1-2",
+      "t": "LLM-powered agents"
+     },
+     {
+      "id": "s7-1-3",
+      "t": "Agent architecture"
+     },
+     {
+      "id": "s7-1-4",
+      "t": "Planning and reasoning concepts"
+     },
+     {
+      "id": "s7-1-5",
+      "t": "Tool calling"
+     },
+     {
+      "id": "s7-1-6",
+      "t": "Function calling"
+     },
+     {
+      "id": "s7-1-7",
+      "t": "Memory"
+     },
+     {
+      "id": "s7-1-8",
+      "t": "Short-term and long-term memory"
+     },
+     {
+      "id": "s7-1-9",
+      "t": "Multi-step task execution"
+     },
+     {
+      "id": "s7-1-10",
+      "t": "Human-in-the-loop approval"
+     },
+     {
+      "id": "s7-1-11",
+      "t": "Agent limitations and safety"
+     }
+    ],
+    "id": "s7-1"
+   },
+   {
+    "name": "Agent frameworks",
+    "note": "Learn one framework deeply before exploring others.",
+    "topics": [
+     {
+      "id": "s7-2-1",
+      "t": "LangChain"
+     },
+     {
+      "id": "s7-2-2",
+      "t": "LangGraph"
+     },
+     {
+      "id": "s7-2-3",
+      "t": "Agent state"
+     },
+     {
+      "id": "s7-2-4",
+      "t": "Nodes and edges"
+     },
+     {
+      "id": "s7-2-5",
+      "t": "Conditional routing"
+     },
+     {
+      "id": "s7-2-6",
+      "t": "Tool integration"
+     },
+     {
+      "id": "s7-2-7",
+      "t": "Multi-agent concepts"
+     },
+     {
+      "id": "s7-2-8",
+      "t": "Workflow orchestration"
+     }
+    ],
+    "id": "s7-2"
+   },
+   {
+    "name": "Advanced RAG",
+    "note": "",
+    "topics": [
+     {
+      "id": "s7-3-1",
+      "t": "Hybrid search"
+     },
+     {
+      "id": "s7-3-2",
+      "t": "Keyword and semantic search"
+     },
+     {
+      "id": "s7-3-3",
+      "t": "Reranking"
+     },
+     {
+      "id": "s7-3-4",
+      "t": "Query rewriting"
+     },
+     {
+      "id": "s7-3-5",
+      "t": "Multi-query retrieval"
+     },
+     {
+      "id": "s7-3-6",
+      "t": "Parent-child retrieval"
+     },
+     {
+      "id": "s7-3-7",
+      "t": "Metadata filtering"
+     },
+     {
+      "id": "s7-3-8",
+      "t": "Advanced chunking"
+     },
+     {
+      "id": "s7-3-9",
+      "t": "RAG evaluation"
+     },
+     {
+      "id": "s7-3-10",
+      "t": "Improving retrieval quality"
+     }
+    ],
+    "id": "s7-3"
+   },
+   {
+    "name": "Fine-tuning and model adaptation",
+    "note": "",
+    "topics": [
+     {
+      "id": "s7-4-1",
+      "t": "Fine-tuning vs RAG"
+     },
+     {
+      "id": "s7-4-2",
+      "t": "When to use each"
+     },
+     {
+      "id": "s7-4-3",
+      "t": "Dataset preparation"
+     },
+     {
+      "id": "s7-4-4",
+      "t": "Instruction datasets"
+     },
+     {
+      "id": "s7-4-5",
+      "t": "LoRA"
+     },
+     {
+      "id": "s7-4-6",
+      "t": "QLoRA"
+     },
+     {
+      "id": "s7-4-7",
+      "t": "Parameter-efficient fine-tuning"
+     },
+     {
+      "id": "s7-4-8",
+      "t": "Hugging Face PEFT"
+     },
+     {
+      "id": "s7-4-9",
+      "t": "Model evaluation"
+     }
+    ],
+    "id": "s7-4"
+   },
+   {
+    "name": "AI application evaluation",
+    "note": "",
+    "topics": [
+     {
+      "id": "s7-5-1",
+      "t": "Accuracy"
+     },
+     {
+      "id": "s7-5-2",
+      "t": "Relevance"
+     },
+     {
+      "id": "s7-5-3",
+      "t": "Faithfulness"
+     },
+     {
+      "id": "s7-5-4",
+      "t": "Hallucination testing"
+     },
+     {
+      "id": "s7-5-5",
+      "t": "Retrieval evaluation"
+     },
+     {
+      "id": "s7-5-6",
+      "t": "Latency"
+     },
+     {
+      "id": "s7-5-7",
+      "t": "Cost monitoring"
+     },
+     {
+      "id": "s7-5-8",
+      "t": "Test datasets"
+     },
+     {
+      "id": "s7-5-9",
+      "t": "LLM-as-a-judge concepts"
+     },
+     {
+      "id": "s7-5-10",
+      "t": "Guardrails and output validation"
+     }
+    ],
+    "id": "s7-5"
+   },
+   {
+    "name": "Databases and system design",
+    "note": "",
+    "topics": [
+     {
+      "id": "s7-6-1",
+      "t": "PostgreSQL"
+     },
+     {
+      "id": "s7-6-2",
+      "t": "Redis fundamentals"
+     },
+     {
+      "id": "s7-6-3",
+      "t": "API design"
+     },
+     {
+      "id": "s7-6-4",
+      "t": "Background tasks"
+     },
+     {
+      "id": "s7-6-5",
+      "t": "Caching"
+     },
+     {
+      "id": "s7-6-6",
+      "t": "Logging"
+     },
+     {
+      "id": "s7-6-7",
+      "t": "Authentication"
+     },
+     {
+      "id": "s7-6-8",
+      "t": "Scalability basics"
+     },
+     {
+      "id": "s7-6-9",
+      "t": "Designing AI application architecture"
+     }
+    ],
+    "id": "s7-6"
+   }
+  ],
+  "targets": [
+   "Build agents that use tools.",
+   "Build multi-step AI workflows.",
+   "Improve RAG systems.",
+   "Understand fine-tuning.",
+   "Evaluate AI applications instead of just checking whether they run."
+  ],
+  "milestone": ""
+ },
+ {
+  "n": 8,
+  "title": "Professional AI engineer",
+  "summary": "Cloud deployment, MLOps, system design, portfolio, internships and job preparation.",
+  "tagline": "",
+  "intro": [
+   "Your final semester should focus on turning your skills into professional-level experience."
+  ],
+  "skills": [
+   {
+    "name": "Deployment and cloud",
+    "note": "",
+    "topics": [
+     {
+      "id": "s8-1-1",
+      "t": "Docker fundamentals"
+     },
+     {
+      "id": "s8-1-2",
+      "t": "Dockerfiles"
+     },
+     {
+      "id": "s8-1-3",
+      "t": "Containers"
+     },
+     {
+      "id": "s8-1-4",
+      "t": "Environment variables"
+     },
+     {
+      "id": "s8-1-5",
+      "t": "Deploying FastAPI"
+     },
+     {
+      "id": "s8-1-6",
+      "t": "Cloud hosting fundamentals"
+     },
+     {
+      "id": "s8-1-7",
+      "t": "AWS, Azure or Google Cloud fundamentals"
+     },
+     {
+      "id": "s8-1-8",
+      "t": "Basic CI/CD"
+     },
+     {
+      "id": "s8-1-9",
+      "t": "Domain and HTTPS basics"
+     }
+    ],
+    "id": "s8-1"
+   },
+   {
+    "name": "MLOps and LLMOps",
+    "note": "",
+    "topics": [
+     {
+      "id": "s8-2-1",
+      "t": "ML model lifecycle"
+     },
+     {
+      "id": "s8-2-2",
+      "t": "Experiment tracking"
+     },
+     {
+      "id": "s8-2-3",
+      "t": "Model versioning"
+     },
+     {
+      "id": "s8-2-4",
+      "t": "MLflow"
+     },
+     {
+      "id": "s8-2-5",
+      "t": "Data and model monitoring"
+     },
+     {
+      "id": "s8-2-6",
+      "t": "Logging and tracing"
+     },
+     {
+      "id": "s8-2-7",
+      "t": "LLM application monitoring"
+     },
+     {
+      "id": "s8-2-8",
+      "t": "Prompt and model version control"
+     },
+     {
+      "id": "s8-2-9",
+      "t": "Production evaluation"
+     }
+    ],
+    "id": "s8-2"
+   },
+   {
+    "name": "Advanced AI system design",
+    "note": "",
+    "topics": [
+     {
+      "id": "s8-3-1",
+      "t": "AI application architecture"
+     },
+     {
+      "id": "s8-3-2",
+      "t": "Designing RAG systems"
+     },
+     {
+      "id": "s8-3-3",
+      "t": "Designing agent workflows"
+     },
+     {
+      "id": "s8-3-4",
+      "t": "Database selection"
+     },
+     {
+      "id": "s8-3-5",
+      "t": "API architecture"
+     },
+     {
+      "id": "s8-3-6",
+      "t": "Scalability"
+     },
+     {
+      "id": "s8-3-7",
+      "t": "Reliability"
+     },
+     {
+      "id": "s8-3-8",
+      "t": "Security"
+     },
+     {
+      "id": "s8-3-9",
+      "t": "Cost optimization"
+     },
+     {
+      "id": "s8-3-10",
+      "t": "Latency optimization"
+     }
+    ],
+    "id": "s8-3"
+   },
+   {
+    "name": "Professional development",
+    "note": "",
+    "topics": [
+     {
+      "id": "s8-4-1",
+      "t": "Advanced Git and GitHub"
+     },
+     {
+      "id": "s8-4-2",
+      "t": "Writing clean code"
+     },
+     {
+      "id": "s8-4-3",
+      "t": "Documentation"
+     },
+     {
+      "id": "s8-4-4",
+      "t": "Unit testing"
+     },
+     {
+      "id": "s8-4-5",
+      "t": "Integration testing"
+     },
+     {
+      "id": "s8-4-6",
+      "t": "Debugging"
+     },
+     {
+      "id": "s8-4-7",
+      "t": "Working with existing codebases"
+     },
+     {
+      "id": "s8-4-8",
+      "t": "Team collaboration"
+     },
+     {
+      "id": "s8-4-9",
+      "t": "Reading technical documentation"
+     }
+    ],
+    "id": "s8-4"
+   },
+   {
+    "name": "Career preparation",
+    "note": "",
+    "topics": [
+     {
+      "id": "s8-5-1",
+      "t": "Professional GitHub profile"
+     },
+     {
+      "id": "s8-5-2",
+      "t": "AI Engineer portfolio"
+     },
+     {
+      "id": "s8-5-3",
+      "t": "Technical resume"
+     },
+     {
+      "id": "s8-5-4",
+      "t": "LinkedIn profile"
+     },
+     {
+      "id": "s8-5-5",
+      "t": "Technical interview preparation"
+     },
+     {
+      "id": "s8-5-6",
+      "t": "Python and ML interview questions"
+     },
+     {
+      "id": "s8-5-7",
+      "t": "DSA fundamentals"
+     },
+     {
+      "id": "s8-5-8",
+      "t": "Explaining your AI projects"
+     },
+     {
+      "id": "s8-5-9",
+      "t": "Internship and job applications"
+     },
+     {
+      "id": "s8-5-10",
+      "t": "Open-source contributions"
+     }
+    ],
+    "id": "s8-5"
+   }
+  ],
+  "targets": [
+   "Have several complete, deployed AI applications.",
+   "Understand how to build and maintain AI systems.",
+   "Be able to explain your architecture and technical decisions.",
+   "Be ready to apply for junior AI Engineer, LLM Engineer and AI Application Developer roles."
+  ],
+  "milestone": ""
+ }
+]

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Engineer Command Center</title>
+<meta name="description" content="AI Engineer Command Center: a personal dashboard for an AI engineering roadmap, projects, remote job applications, daily learning, prayer tracking and screen time.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050b1f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<noscript>This app needs JavaScript. Please enable it in your browser.</noscript>
+
+<section class="auth-screen" id="auth-screen" aria-labelledby="auth-title">
+  <div class="auth-card">
+    <div class="auth-brand">
+      <div class="auth-logo">AI</div>
+      <span>AI ENGINEER COMMAND CENTER</span>
+    </div>
+
+    <h1 id="auth-title">Welcome Back</h1>
+    <p id="auth-subtitle">Sign in to access your personal dashboard.</p>
+
+    <form id="auth-form">
+      <label for="auth-email">Email Address</label>
+      <input
+        type="email"
+        id="auth-email"
+        placeholder="you@example.com"
+        autocomplete="email"
+        required
+      >
+
+      <label for="auth-password">Password</label>
+      <div class="auth-password">
+        <input
+          type="password"
+          id="auth-password"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          minlength="6"
+          required
+        >
+        <button type="button" id="auth-toggle-password">Show</button>
+      </div>
+
+      <p id="auth-message" role="status" aria-live="polite"></p>
+
+      <button type="submit" class="btn pri" id="auth-submit">
+        Sign In
+      </button>
+    </form>
+<button type="button" class="btn" id="google-login"
+  style="width:100%;margin-top:14px;justify-content:center">
+  Continue with Google
+</button>
+    <p class="auth-switch">
+      <span id="auth-switch-text">Don't have an account?</span>
+      <button type="button" id="auth-switch">Create Account</button>
+    </p>
+  </div>
+</section>
+
+<div class="syncbar" id="syncbar" hidden></div>
+<div class="app" id="app" hidden>
+  <aside class="side" id="side" aria-label="Main navigation">
+    <div class="brand"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#021028" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/><circle cx="12" cy="12" r="2.6"/></svg></span><span>AI Engineer<small>Command Center</small></span></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="sfoot">
+      <p id="status" role="status">Saved on this device</p>
+      <p class="hintx" id="lastexp" style="margin:-4px 0 10px"></p>
+      <div class="row"><button class="btn" id="exp" type="button">Export</button><button class="btn" id="imp" type="button">Restore</button></div>
+      <button class="btn" id="undo" type="button" hidden style="width:100%;margin-top:8px">Undo last restore</button>
+      <button class="btn" id="logout" type="button" style="width:100%;margin-top:8px">
+  Sign Out
+</button>
+      <input type="file" id="file" accept="application/json,.json" hidden>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div>
+    <div class="top"><span id="topt">AI Engineer</span><button class="btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false">Menu</button></div>
+    <main id="main">
+      <section class="panel" id="p-engineer" aria-labelledby="h-eng">
+        <div class="hero">
+          <div>
+            <h1 id="h-eng">ENGINEER YOUR FUTURE WITH AI.</h1>
+            <p class="tag">Learn. Build. Experiment. Deploy. Repeat.</p>
+            <p class="lead">This is my personal journey towards becoming a professional AI Engineer. Every semester adds a layer: code, data, models, language models and finally real products that people use. This command center keeps the plan, the projects and the daily habits in one place.</p>
+            <div class="btns"><button class="btn pri" type="button" data-go="roadmap">Open the roadmap</button><button class="btn" type="button" id="toJourney">See my journey</button></div>
+          </div>
+          <svg class="net" id="net" viewBox="0 0 400 320" role="img" aria-label="Illustration of a neural network with glowing connections"></svg>
+        </div>
+        <blockquote class="quote"><p>The future depends on what you do today.</p><cite>Mahatma Gandhi</cite></blockquote>
+
+        <h2>Your progress at a glance</h2>
+        <p class="sub">Live numbers from your own records. Select a card to open its tab.</p>
+        <div class="glance" id="glance"></div>
+
+        <h2>What Does an AI Engineer Do?</h2>
+        <p class="sub">An AI Engineer designs, develops and deploys intelligent applications.</p>
+        <div class="grid">
+          <div class="card"><h3>Artificial Intelligence</h3><p>Systems that perceive, reason and act.</p></div>
+          <div class="card"><h3>Machine Learning</h3><p>Models that learn patterns from data.</p></div>
+          <div class="card"><h3>Deep Learning</h3><p>Neural networks for vision, speech and text.</p></div>
+          <div class="card"><h3>LLMs</h3><p>Large language models as a building block.</p></div>
+          <div class="card"><h3>RAG</h3><p>Retrieval-Augmented Generation grounds answers in your documents.</p></div>
+          <div class="card"><h3>Agents and Automation</h3><p>AI that uses tools and runs workflows.</p></div>
+        </div>
+        <div class="builds" aria-label="Products AI Engineers build"><span>Intelligent chatbots</span><span>Document assistants</span><span>AI agents</span><span>Automated workflows</span></div>
+
+        <h2 id="journey">My Journey to Becoming an AI Engineer</h2>
+        <p class="sub">Six semesters, one direction. Select a semester to mark where you are now.</p>
+        <ol class="tl" id="tl"></ol>
+        <p class="hint" id="jhint"></p>
+      </section>
+
+      <section class="panel" id="p-roadmap" hidden aria-labelledby="h-rm">
+        <div class="rmtop">
+          <div><h1 class="ph" id="h-rm">Roadmap</h1><p class="lead">Your complete AI Engineer roadmap for semesters 3 to 8. Tick each topic as you learn it. Every percentage on this page is calculated from the topics you have actually completed.</p></div>
+          <div class="card ov" id="rm-ov"></div>
+        </div>
+        <div class="tool">
+          <input type="search" id="rm-q" placeholder="Search skills and topics" aria-label="Search skills and topics" autocomplete="off">
+          <div class="seg" role="group" aria-label="Filter"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="todo" aria-pressed="false">Incomplete</button><button type="button" data-f="done" aria-pressed="false">Completed</button></div>
+          <button class="btn" type="button" id="rm-ea">Expand all</button><button class="btn" type="button" id="rm-ca">Collapse all</button><button class="btn pri" type="button" id="rm-done">View completed</button>
+        </div>
+        <div id="rm-list"></div>
+        <dialog id="rm-dlg" aria-labelledby="rm-dt"><div class="dh"><h3 id="rm-dt">Completed</h3><button class="btn" type="button" id="rm-dx">Close</button></div><div class="db" id="rm-db"></div></dialog>
+      </section>
+
+      <section class="panel" id="p-projects" hidden aria-labelledby="h-pj">
+        <div class="phead">
+          <div><h1 class="ph" id="h-pj">Projects</h1><p class="lead" style="margin:0">Every project you build on the way to becoming an AI Engineer, in one place.</p></div>
+          <button class="btn pri big" type="button" id="pj-add">+ Add New Project</button>
+        </div>
+        <div class="pstats" id="pj-stats"></div>
+        <div class="tool">
+          <input type="search" id="pj-q" placeholder="Search by project name or technology" aria-label="Search projects" autocomplete="off">
+          <select id="pj-fs" aria-label="Filter by semester"><option value="all">All semesters</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+          <select id="pj-ft" aria-label="Filter by status"><option value="all">All statuses</option><option>Planned</option><option>In Progress</option><option>Completed</option><option>Portfolio Ready</option></select>
+          <div class="seg" role="group" aria-label="View"><button type="button" data-v="table" aria-pressed="true">Table</button><button type="button" data-v="cards" aria-pressed="false">Cards</button></div>
+        </div>
+        <div id="pj-list"></div>
+
+        <dialog class="wide" id="pj-form" aria-labelledby="pf-t">
+          <div class="dh"><h3 id="pf-t">Add New Project</h3><button class="btn" type="button" data-close="pj-form">Close</button></div>
+          <form id="pf" novalidate><div class="db">
+            <div class="fg2">
+              <div class="fl full"><fieldset><legend id="pf-sl">Step 1: Select the semester</legend><div class="sp" id="pf-sem" role="radiogroup" aria-labelledby="pf-sl"></div></fieldset></div>
+              <div class="fl full"><label for="pf-name">Project name</label><input id="pf-name" maxlength="120" autocomplete="off"></div>
+              <div class="fl full"><label for="pf-desc">Project description</label><textarea id="pf-desc" maxlength="2000"></textarea></div>
+              <div class="fl full"><label for="pf-tech">Technologies used</label><input id="pf-tech" placeholder="Python, PyTorch, FastAPI" autocomplete="off"><p class="hintx">Separate technologies with commas.</p></div>
+              <div class="fl"><label for="pf-cat">Project category</label><input id="pf-cat" list="pf-cats" maxlength="60" autocomplete="off"><datalist id="pf-cats"><option>Machine Learning</option><option>Data Science</option><option>Deep Learning</option><option>NLP</option><option>Computer Vision</option><option>LLM Application</option><option>RAG</option><option>AI Agent</option><option>Backend / API</option><option>Automation</option><option>MLOps / Deployment</option></datalist></div>
+              <div class="fl"><label for="pf-st">Project status</label><select id="pf-st"><option>Planned</option><option>In Progress</option><option>Completed</option><option>Portfolio Ready</option></select></div>
+              <div class="fl"><label for="pf-start">Start date</label><input type="date" id="pf-start"></div>
+              <div class="fl"><label for="pf-end">Completion date (optional)</label><input type="date" id="pf-end"></div>
+              <div class="fl"><label for="pf-gh">GitHub repository URL (optional)</label><input id="pf-gh" type="url" placeholder="https://github.com/you/project" autocomplete="off"></div>
+              <div class="fl"><label for="pf-live">Live deployment URL (optional)</label><input id="pf-live" type="url" placeholder="https://" autocomplete="off"></div>
+              <div class="fl full"><label for="pf-notes">Personal notes</label><textarea id="pf-notes" maxlength="4000"></textarea></div>
+            </div>
+            <p class="ferr" id="pf-err" role="alert"></p>
+          </div>
+          <div class="dfoot"><button class="btn" type="button" data-close="pj-form">Cancel</button><button class="btn pri" type="submit" id="pf-save">Save project</button></div></form>
+        </dialog>
+        <dialog class="wide" id="pj-view" aria-labelledby="pv-t"><div class="dh"><h3 id="pv-t">Project</h3><button class="btn" type="button" data-close="pj-view">Close</button></div><div class="db" id="pv-b"></div><div class="dfoot"><button class="btn dng" type="button" id="pv-del">Delete</button><button class="btn pri" type="button" id="pv-edit">Edit project</button></div></dialog>
+        <dialog id="pj-del" aria-labelledby="pd-t"><div class="dh"><h3 id="pd-t">Delete this project?</h3></div><div class="db"><p id="pd-m"></p><p class="mut">This permanently removes the project and cannot be undone.</p></div><div class="dfoot"><button class="btn" type="button" data-close="pj-del">Cancel</button><button class="btn dng" type="button" id="pd-ok">Delete permanently</button></div></dialog>
+      </section>
+
+      <section class="panel" id="p-remote-jobs" hidden aria-labelledby="h-rj">
+        <h1 class="ph" id="h-rj">Remote Jobs</h1>
+        <p class="lead" style="margin:0" id="rj-top"></p>
+        <div class="warn" role="note"><b>Check country eligibility.</b> Many remote jobs are limited to certain countries, time zones or payment methods. A job marked "remote" may still not accept applicants from Pakistan, so confirm Pakistan eligibility in every posting before you apply.</div>
+        <div class="seg stabs" role="group" aria-label="Remote jobs sections"><button type="button" data-rs="road" aria-pressed="true">Career Roadmap</button><button type="button" data-rs="apps" aria-pressed="false">Applications</button><button type="button" data-rs="plat" aria-pressed="false">Job Platforms</button></div>
+
+        <div id="rs-road">
+          <div class="rjsems" id="rj-sems" role="group" aria-label="Choose a semester"></div>
+          <div id="rj-sem"></div>
+        </div>
+
+        <div id="rs-apps" hidden>
+          <div class="phead" style="margin-top:18px"><div><h2 style="margin:0">Job applications</h2><p class="sub" style="margin:4px 0 0">Your own application records. Nothing here is a verified vacancy.</p></div><button class="btn pri big" type="button" id="aj-add">+ Add Job Application</button></div>
+          <div class="pstats" id="aj-stats"></div>
+          <p class="hintx">In progress means Preparing, Applied, Assessment or Interview. Interested is a saved role.</p>
+          <div class="tool">
+            <input type="search" id="aj-q" placeholder="Search company, job title or location" aria-label="Search applications" autocomplete="off">
+            <select id="aj-fs" aria-label="Filter by status"><option value="all">All statuses</option><option>Interested</option><option>Preparing</option><option>Applied</option><option>Assessment</option><option>Interview</option><option>Selected</option><option>Rejected</option></select>
+            <select id="aj-fw" aria-label="Filter by work type"><option value="all">Remote and hybrid</option><option>Remote</option><option>Hybrid</option></select>
+          </div>
+          <div id="aj-list"></div>
+        </div>
+
+        <div id="rs-plat" hidden>
+          <div class="warn" style="margin-top:18px" role="note"><b>These are search links, not verified vacancies.</b> This page has no live job search, so it shows no job postings, company names, salaries or deadlines. Open a platform and search it yourself, then add real roles you find to your Applications tab.</div>
+          <div class="plat" id="rj-plat"></div>
+        </div>
+
+        <dialog class="wide" id="rj-job" aria-labelledby="rjj-t"><div class="dh"><h3 id="rjj-t">Job</h3><button class="btn" type="button" data-close="rj-job">Close</button></div><div class="db" id="rjj-b"></div><div class="dfoot"><button class="btn pri" type="button" id="rjj-track">Track an application for this role</button></div></dialog>
+
+        <dialog class="wide" id="aj-form" aria-labelledby="af-t">
+          <div class="dh"><h3 id="af-t">Add Job Application</h3><button class="btn" type="button" data-close="aj-form">Close</button></div>
+          <form id="af" novalidate><div class="db"><div class="fg2">
+            <div class="fl"><label for="af-co">Company name</label><input id="af-co" maxlength="120" autocomplete="off"></div>
+            <div class="fl"><label for="af-ti">Job title</label><input id="af-ti" list="af-tis" maxlength="140" autocomplete="off"><datalist id="af-tis"></datalist></div>
+            <div class="fl"><label for="af-lo">Job location</label><input id="af-lo" maxlength="120" autocomplete="off" placeholder="City, country, or Worldwide"></div>
+            <div class="fl"><label for="af-wt">Remote or hybrid</label><select id="af-wt"><option>Remote</option><option>Hybrid</option></select></div>
+            <div class="fl full"><label for="af-url">Job posting URL</label><input id="af-url" type="url" placeholder="https://" autocomplete="off"></div>
+            <div class="fl"><label for="af-dt">Date applied</label><input type="date" id="af-dt"></div>
+            <div class="fl"><label for="af-st">Application status</label><select id="af-st"><option>Interested</option><option>Preparing</option><option>Applied</option><option>Assessment</option><option>Interview</option><option>Selected</option><option>Rejected</option></select></div>
+            <div class="fl full"><label for="af-cp">Salary or compensation (optional)</label><input id="af-cp" maxlength="120" autocomplete="off"></div>
+            <div class="fl full"><label for="af-no">Notes</label><textarea id="af-no" maxlength="4000"></textarea></div>
+          </div><p class="ferr" id="af-err" role="alert"></p></div>
+          <div class="dfoot"><button class="btn" type="button" data-close="aj-form">Cancel</button><button class="btn pri" type="submit">Save application</button></div></form>
+        </dialog>
+        <dialog id="aj-del" aria-labelledby="ad-t"><div class="dh"><h3 id="ad-t">Delete this application?</h3></div><div class="db"><p id="ad-m"></p><p class="mut">This permanently removes the record and cannot be undone.</p></div><div class="dfoot"><button class="btn" type="button" data-close="aj-del">Cancel</button><button class="btn dng" type="button" id="ad-ok">Delete permanently</button></div></dialog>
+      </section>
+
+      <section class="panel" id="p-daily-learning" hidden aria-labelledby="h-ln">
+        <div class="phead">
+          <div><h1 class="ph" id="h-ln">Daily Learning</h1><p class="lead" style="margin:0">Your personal knowledge journal. Record what you learn each day and build a history you can search.</p></div>
+          <button class="btn pri big" type="button" id="ln-add">+ Add What I Learned Today</button>
+        </div>
+        <div class="pstats l5" id="ln-stats"></div>
+        <div class="phead" style="margin-top:22px">
+          <div class="seg" role="group" aria-label="Journal view"><button type="button" data-lv="tl" aria-pressed="true">Timeline</button><button type="button" data-lv="cal" aria-pressed="false">Calendar</button></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="ln-ecsv">Export CSV</button><button class="btn" type="button" id="ln-ejson">Export JSON</button></div>
+        </div>
+
+        <div id="lv-tl">
+          <div class="tool">
+            <input type="search" id="ln-q" placeholder="Search concepts, notes and technologies" aria-label="Search entries" autocomplete="off">
+            <select id="ln-fr" aria-label="Filter by date range"><option value="all">All dates</option><option value="today">Today</option><option value="week">This week</option><option value="lweek">Last week</option><option value="month">This month</option><option value="lmonth">Last month</option><option value="date">Specific date</option></select>
+            <input type="date" id="ln-fd" aria-label="Choose a date" hidden style="flex:0 0 auto">
+            <select id="ln-fc" aria-label="Filter by category"><option value="all">All categories</option><option>Python</option><option>Machine Learning</option><option>Deep Learning</option><option>LLMs</option><option>RAG</option><option>AI Agents</option><option>Mathematics</option><option>DSA</option><option>Other</option></select>
+            <select id="ln-fs" aria-label="Filter by semester"><option value="all">All semesters</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+          </div>
+          <p class="hint2" id="ln-count"></p>
+          <div id="ln-list"></div>
+        </div>
+
+        <div id="lv-cal" hidden>
+          <div class="calh"><h2 id="cal-t"></h2><div style="display:flex;gap:8px"><button class="btn" type="button" id="cal-p" aria-label="Previous month">Prev</button><button class="btn" type="button" id="cal-n0">Today</button><button class="btn" type="button" id="cal-n" aria-label="Next month">Next</button></div></div>
+          <div class="cal" id="cal-g"></div>
+          <div id="cal-d"></div>
+        </div>
+
+        <dialog class="wide lnf" id="ln-form" aria-labelledby="lf-t">
+          <div class="dh"><h3 id="lf-t">Add What I Learned Today</h3><button class="btn" type="button" data-close="ln-form">Close</button></div>
+          <form id="lf" novalidate><div class="db"><div class="fg2">
+            <div class="fl full"><label for="lf-ti">Learning title</label><input id="lf-ti" maxlength="140" autocomplete="off"></div>
+            <div class="fl full"><label for="lf-le">What did I learn?</label><textarea id="lf-le" maxlength="4000"></textarea></div>
+            <div class="fl"><label for="lf-ca">Subject or category</label><select id="lf-ca"><option>Python</option><option>Machine Learning</option><option>Deep Learning</option><option>LLMs</option><option>RAG</option><option>AI Agents</option><option>Mathematics</option><option>DSA</option><option>Other</option></select></div>
+            <div class="fl"><label for="lf-te">Related technology</label><input id="lf-te" maxlength="100" autocomplete="off" placeholder="PyTorch, FastAPI, Pandas"></div>
+            <div class="fl"><label for="lf-se">Semester</label><select id="lf-se"><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+            <div class="fl"><label for="lf-dt">Learning date</label><input type="date" id="lf-dt"></div>
+            <div class="fl"><label for="lf-df">Difficulty level</label><select id="lf-df"><option>Easy</option><option selected>Medium</option><option>Hard</option></select></div>
+            <div class="fl"><label for="lf-ur">Resource URL (optional)</label><input id="lf-ur" type="url" placeholder="https://" autocomplete="off"></div>
+            <div class="fl full"><label for="lf-no">Personal notes</label><textarea id="lf-no" class="tall" maxlength="8000"></textarea></div>
+          </div><p class="ferr" id="lf-err" role="alert"></p></div>
+          <div class="dfoot"><button class="btn" type="button" data-close="ln-form">Cancel</button><button class="btn pri" type="submit">Save entry</button></div></form>
+        </dialog>
+        <dialog class="wide" id="ln-view" aria-labelledby="lv-t"><div class="dh"><h3 id="lv-t">Entry</h3><button class="btn" type="button" data-close="ln-view">Close</button></div><div class="db" id="lv-b"></div><div class="dfoot"><button class="btn dng" type="button" id="lv-del">Delete</button><button class="btn pri" type="button" id="lv-edit">Edit entry</button></div></dialog>
+        <dialog id="ln-del" aria-labelledby="ld-t"><div class="dh"><h3 id="ld-t">Delete this entry?</h3></div><div class="db"><p id="ld-m"></p><p class="mut">This permanently removes the entry and cannot be undone.</p></div><div class="dfoot"><button class="btn" type="button" data-close="ln-del">Cancel</button><button class="btn dng" type="button" id="ld-ok">Delete permanently</button></div></dialog>
+      </section>
+
+      <section class="panel" id="p-screen-time" hidden aria-labelledby="h-sc">
+        <div class="phead">
+          <div><h1 class="ph" id="h-sc">Screen Time</h1><p class="lead" style="margin:0">A manual digital wellbeing log. Every entry is recorded by you. Nothing is detected automatically from your devices.</p></div>
+          <button class="btn pri big" type="button" id="sc-add">+ Add Screen Time</button>
+        </div>
+        <div class="pstats s6" id="sc-top"></div>
+        <p class="hintx">Averages use days that have at least one record. The month figures cover the current month so far. Highest and lowest days compare daily totals across all devices.</p>
+
+        <h2 class="sub2">Choose a period</h2>
+        <div class="pbar">
+          <div class="seg" role="group" aria-label="Period"><button type="button" data-sp="today">Today</button><button type="button" data-sp="yday">Yesterday</button><button type="button" data-sp="7d">Last 7 days</button><button type="button" data-sp="30d">Last 30 days</button><button type="button" data-sp="month">Current month</button><button type="button" data-sp="custom">Custom range</button></div>
+          <span id="sc-cr" hidden style="display:none;gap:8px;align-items:center"><label class="hint2" for="sc-from">From</label><input type="date" id="sc-from"><label class="hint2" for="sc-to">To</label><input type="date" id="sc-to"></span>
+        </div>
+        <p class="hintx" id="sc-pl"></p>
+        <div class="pstats s6 sm" id="sc-per"></div>
+
+        <div id="sc-charts"></div>
+
+        <h2 class="sub2">Productivity insights</h2>
+        <ul class="ins" id="sc-ins"></ul>
+        <p class="hintx">These observations come only from the records you entered. They are not detected from your devices.</p>
+
+        <h2 class="sub2">History</h2>
+        <div class="tool">
+          <input type="search" id="sc-q" placeholder="Search notes, categories, devices or dates" aria-label="Search records" autocomplete="off">
+          <select id="sc-fd" aria-label="Filter by device"><option value="all">All devices</option><option>Laptop</option><option>Mobile</option><option>Tablet</option><option>Desktop</option><option>Other</option></select>
+        </div>
+        <p class="hint2" id="sc-cnt"></p>
+        <div id="sc-list"></div>
+
+        <dialog class="wide" id="sc-form" aria-labelledby="sf-t">
+          <div class="dh"><h3 id="sf-t">Add Screen Time</h3><button class="btn" type="button" data-close="sc-form">Close</button></div>
+          <form id="sf" novalidate><div class="db"><div class="fg2">
+            <div class="fl"><label for="sf-dt">Date</label><input type="date" id="sf-dt"></div>
+            <div class="fl"><label for="sf-dv">Device</label><select id="sf-dv"><option>Laptop</option><option>Mobile</option><option>Tablet</option><option>Desktop</option><option>Other</option></select></div>
+            <div class="fl"><label for="sf-h">Hours</label><input type="number" id="sf-h" min="0" max="24" step="1" value="0" inputmode="numeric"></div>
+            <div class="fl"><label for="sf-m">Minutes</label><input type="number" id="sf-m" min="0" max="59" step="1" value="0" inputmode="numeric"></div>
+            <div class="fl full"><p class="mile" id="sf-pv" style="margin:0" aria-live="polite"></p></div>
+            <div class="fl"><label for="sf-ca">Usage category (optional)</label><input id="sf-ca" list="sf-cats" maxlength="60" autocomplete="off"><datalist id="sf-cats"><option>Study</option><option>Coding</option><option>Work</option><option>Entertainment</option><option>Social media</option><option>Communication</option><option>Reading</option></datalist></div>
+            <div class="fl"><label for="sf-no">Short note (optional)</label><input id="sf-no" maxlength="200" autocomplete="off"></div>
+          </div><p class="ferr" id="sf-err" role="alert"></p></div>
+          <div class="dfoot"><button class="btn" type="button" data-close="sc-form">Cancel</button><button class="btn pri" type="submit">Save record</button></div></form>
+        </dialog>
+        <dialog id="sc-del" aria-labelledby="sd-t"><div class="dh"><h3 id="sd-t">Delete this record?</h3></div><div class="db"><p id="sd-m"></p><p class="mut">This permanently removes the record and cannot be undone.</p></div><div class="dfoot"><button class="btn" type="button" data-close="sc-del">Cancel</button><button class="btn dng" type="button" id="sd-ok">Delete permanently</button></div></dialog>
+      </section>
+      <div id="sc-tip" role="tooltip"></div>
+
+      <section class="panel" id="p-daily-namaz" hidden aria-labelledby="h-nz">
+        <div class="nzhero">
+          <h1 id="h-nz">Daily Namaz Tracker</h1>
+          <p>Track your five daily prayers, one date at a time. A prayer is only marked when you check it yourself.</p>
+        </div>
+        <div class="nzmain">
+          <div class="card">
+            <div class="calh"><h2 id="nz-t"></h2><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" type="button" id="nz-yp" aria-label="Previous year">&laquo;</button><button class="btn" type="button" id="nz-mp" aria-label="Previous month">&lsaquo;</button><button class="btn" type="button" id="nz-t0">Today</button><button class="btn" type="button" id="nz-mn" aria-label="Next month">&rsaquo;</button><button class="btn" type="button" id="nz-yn" aria-label="Next year">&raquo;</button></div></div>
+            <div class="cal" id="nz-g"></div>
+            <div class="nzleg"><span><i style="background:#10b98177"></i>Some prayers marked</span><span><i style="background:#e6c36acc"></i>All five marked</span><span><i style="background:#e6c36a;border-radius:50%"></i>Has a note</span><span><i style="box-shadow:inset 0 0 0 2px #e6c36a"></i>Today</span></div>
+          </div>
+          <div class="card" id="nz-dayc">
+            <div id="nz-day"></div>
+            <div class="nzn"><label for="nz-note" style="font-weight:600;font-size:14px">Note for this date (optional)</label><textarea id="nz-note" maxlength="500" placeholder="Write a short personal note if you wish"></textarea><p class="hintx" id="nz-ns"></p></div>
+          </div>
+        </div>
+
+        <h2 class="sub2" id="nz-mt"></h2>
+        <div class="pstats n4" id="nz-ms"></div>
+        <div class="card nzper" id="nz-per"></div>
+        <p class="hintx">Only past days and today are counted. Future dates are never counted as missed, and a day with no record counts as nothing marked.</p>
+
+        <h2 class="sub2">Prayer history</h2>
+        <div class="pbar">
+          <div class="seg" role="group" aria-label="History period"><button type="button" data-nh="today">Today</button><button type="button" data-nh="yday">Yesterday</button><button type="button" data-nh="week">Current week</button><button type="button" data-nh="month">Current month</button><button type="button" data-nh="prev">Previous months</button><button type="button" data-nh="custom">Custom range</button></div>
+          <select id="nz-pm" aria-label="Choose a previous month" style="display:none;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:#0c1a40;color:var(--ink);font:inherit"></select>
+          <span id="nz-cr" style="display:none;gap:8px;align-items:center"><label class="hint2" for="nz-from">From</label><input type="date" id="nz-from"><label class="hint2" for="nz-to">To</label><input type="date" id="nz-to"></span>
+        </div>
+        <p class="hintx" id="nz-hs"></p>
+        <div id="nz-hl"></div>
+      </section>
+    </main>
+  </div>
+</div>
+<dialog id="rs-dlg" aria-labelledby="rs-t"><div class="dh"><h3 id="rs-t">Restore this backup?</h3></div><div class="db"><p id="rs-m"></p><p class="mut">Restoring replaces everything currently saved in this app. Your current data is kept aside so you can undo the restore from the sidebar.</p></div><div class="dfoot"><button class="btn" type="button" data-close="rs-dlg">Cancel</button><button class="btn pri" type="button" id="rs-ok">Restore backup</button></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

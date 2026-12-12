@@ -1,0 +1,394 @@
+{
+ "top": [
+  "The idea is simple: after completing each semester, identify the remote jobs you can realistically start applying for based on the skills you've learned.",
+  "These are career targets, not guaranteed job offers. You may qualify for internships, freelance projects or junior roles depending on your practical skills and portfolio.",
+  "One important distinction: completing a semester alone does not make you job-ready. Your projects, GitHub profile, communication and ability to solve real tasks matter just as much."
+ ],
+ "sems": [
+  {
+   "n": 3,
+   "name": "Python and programming foundation",
+   "stage": "First remote-work target",
+   "intro": [
+    "At this stage, don't target full AI Engineer positions yet. Your strongest opportunities are small Python tasks, automation and beginner technical work."
+   ],
+   "jobs": [
+    {
+     "title": "Junior Python Developer",
+     "does": "Write functions, use OOP, handle files, debug basic programs and use Git.",
+     "id": "j3-1",
+     "prio": true
+    },
+    {
+     "title": "Python Automation Freelancer",
+     "does": "Automate repetitive tasks, process files, work with CSV/JSON and write useful scripts.",
+     "id": "j3-2",
+     "prio": true
+    },
+    {
+     "title": "Web Scraping Assistant",
+     "does": "Use Python requests and BeautifulSoup to collect and organize publicly accessible data.",
+     "id": "j3-3",
+     "prio": false
+    },
+    {
+     "title": "AI Data Annotator / Data Labeling Associate",
+     "does": "Label text or images, categorize information and follow quality guidelines.",
+     "id": "j3-4",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "Python Automation Freelancer",
+    "Junior Python Developer"
+   ],
+   "projIntro": "Before applying, build at least three projects:",
+   "projects": [
+    "Expense Tracker using Python and file handling",
+    "Automated CSV/Excel data organizer",
+    "Website data extractor using Python and BeautifulSoup"
+   ],
+   "notes": [
+    "A real remote scraping contract, for example, asks for Python, scraping tools, JSON/CSV and examples of previous projects.",
+    "Realistic expectation: Freelance tasks, small contracts and internships are more realistic than a full-time remote Python developer job at this stage."
+   ],
+   "skills": [
+    "Python",
+    "Functions and OOP",
+    "File handling (CSV, JSON)",
+    "Debugging",
+    "Git",
+    "Python requests and BeautifulSoup",
+    "Automation scripts"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Data science and machine learning foundation",
+   "stage": "More opportunities",
+   "intro": [
+    "After learning NumPy, Pandas, visualization, statistics and basic ML, you can target:"
+   ],
+   "jobs": [
+    {
+     "title": "Junior Data Analyst",
+     "does": "Clean datasets, use Pandas, SQL basics, create charts and explain findings.",
+     "id": "j4-1",
+     "prio": true
+    },
+    {
+     "title": "Data Science Intern",
+     "does": "Perform EDA, prepare datasets and assist with ML experiments.",
+     "id": "j4-2",
+     "prio": true
+    },
+    {
+     "title": "Machine Learning Intern",
+     "does": "Train basic Scikit-learn models and evaluate their performance.",
+     "id": "j4-3",
+     "prio": false
+    },
+    {
+     "title": "Python Data Processing Freelancer",
+     "does": "Clean, merge, transform and organize datasets using Python.",
+     "id": "j4-4",
+     "prio": true
+    },
+    {
+     "title": "Junior Business Intelligence Analyst",
+     "does": "Work with data, SQL, dashboards and basic reporting.",
+     "id": "j4-5",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "Junior Data Analyst",
+    "Data Science Intern",
+    "Python Data Processing Freelancer"
+   ],
+   "projIntro": "Build these projects first:",
+   "projects": [
+    "Sales Data Analysis Dashboard",
+    "Customer Segmentation using K-Means",
+    "House Price Prediction using regression",
+    "Student Performance Analysis"
+   ],
+   "notes": [
+    "A remote Pakistan-based junior data scientist opportunity has advertised Python, SQL, Pandas, NumPy and visualization alongside exposure to AI tools. Its listed application deadline was December 1, 2026, so treat it as an example of the skill combination, not an open vacancy."
+   ],
+   "skills": [
+    "NumPy",
+    "Pandas",
+    "Data visualization",
+    "Statistics",
+    "SQL basics",
+    "Scikit-learn models",
+    "EDA and dashboards"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Deep learning and NLP",
+   "stage": "",
+   "intro": [
+    "Now you have Python, ML, neural networks, PyTorch and NLP fundamentals. You can start targeting more specialized AI opportunities."
+   ],
+   "jobs": [
+    {
+     "title": "Machine Learning Intern",
+     "does": "Prepare data, train models and evaluate ML experiments.",
+     "id": "j5-1",
+     "prio": true
+    },
+    {
+     "title": "Junior Machine Learning Developer",
+     "does": "Implement basic ML models and integrate them into Python applications.",
+     "id": "j5-2",
+     "prio": false
+    },
+    {
+     "title": "Deep Learning Intern",
+     "does": "Work with PyTorch, neural networks and training pipelines.",
+     "id": "j5-3",
+     "prio": false
+    },
+    {
+     "title": "NLP Intern / NLP Research Assistant",
+     "does": "Perform text preprocessing, classification and basic NLP experiments.",
+     "id": "j5-4",
+     "prio": true
+    },
+    {
+     "title": "Computer Vision Intern",
+     "does": "Work with image datasets, CNNs and image classification.",
+     "id": "j5-5",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "Machine Learning Intern",
+    "NLP Intern"
+   ],
+   "projIntro": "Build these projects first:",
+   "projects": [
+    "Image Classification System using CNN",
+    "Sentiment Analysis using NLP",
+    "News or Document Text Classifier",
+    "Resume Classification System"
+   ],
+   "notes": [
+    "At this stage, focus on internships and supervised junior work. A full-time remote ML Engineer position may ask for considerably more experience."
+   ],
+   "skills": [
+    "Python",
+    "Machine learning",
+    "Neural networks",
+    "PyTorch",
+    "NLP fundamentals",
+    "CNNs and image classification",
+    "Text preprocessing"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "LLM application engineering",
+   "stage": "Major career opportunity stage",
+   "intro": [
+    "This is where your job options start matching your long-term AI Engineer goal more directly.",
+    "You will know Python, FastAPI, LLM APIs, prompt engineering, embeddings, vector databases and RAG."
+   ],
+   "jobs": [
+    {
+     "title": "LLM Application Developer Intern",
+     "does": "Build applications using LLM APIs and prompt engineering.",
+     "id": "j6-1",
+     "prio": true
+    },
+    {
+     "title": "AI Chatbot Developer",
+     "does": "Create chatbots, connect APIs and manage conversation flows.",
+     "id": "j6-2",
+     "prio": true
+    },
+    {
+     "title": "RAG Developer Intern",
+     "does": "Build document-based question-answering systems using embeddings and vector databases.",
+     "id": "j6-3",
+     "prio": true
+    },
+    {
+     "title": "Junior Python Backend Developer",
+     "does": "Build FastAPI endpoints, connect databases and integrate AI APIs.",
+     "id": "j6-4",
+     "prio": false
+    },
+    {
+     "title": "Generative AI Intern",
+     "does": "Assist with LLM applications, model APIs, prompt design and testing.",
+     "id": "j6-5",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "LLM Application Developer Intern",
+    "AI Chatbot Developer",
+    "RAG Developer Intern"
+   ],
+   "projIntro": "Build these projects first:",
+   "projects": [
+    "PDF Chatbot with source references",
+    "AI Customer Support Chatbot",
+    "University Knowledge Base RAG System",
+    "AI Resume Analyzer using an LLM API"
+   ],
+   "notes": [
+    "A useful job-search example is the remote junior AI engineer category: a recent listing described LLM, RAG and agent application development using Python, model APIs, LangChain and cloud tools, while still asking for 1–4 years of hands-on experience.",
+    "This is why a strong portfolio and practical experience will matter even when you apply for junior positions."
+   ],
+   "skills": [
+    "Python",
+    "FastAPI",
+    "LLM APIs",
+    "Prompt engineering",
+    "Embeddings",
+    "Vector databases",
+    "RAG",
+    "Databases"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Advanced AI engineering",
+   "stage": "",
+   "intro": [
+    "By this stage, you should be able to build RAG systems, AI agents, tool-calling applications and multi-step workflows."
+   ],
+   "jobs": [
+    {
+     "title": "Junior Generative AI Engineer",
+     "does": "Build and integrate LLM-powered applications.",
+     "id": "j7-1",
+     "prio": true
+    },
+    {
+     "title": "RAG Application Developer",
+     "does": "Develop retrieval pipelines, vector search, reranking and evaluation.",
+     "id": "j7-2",
+     "prio": true
+    },
+    {
+     "title": "AI Agent Developer",
+     "does": "Build agents that use tools, APIs, memory and workflows.",
+     "id": "j7-3",
+     "prio": false
+    },
+    {
+     "title": "AI Automation Developer",
+     "does": "Automate business processes using LLMs, APIs and workflow tools.",
+     "id": "j7-4",
+     "prio": true
+    },
+    {
+     "title": "Junior LLM Engineer",
+     "does": "Work with model APIs, prompt design, evaluation and application optimization.",
+     "id": "j7-5",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "Junior Generative AI Engineer",
+    "RAG Application Developer",
+    "AI Automation Developer"
+   ],
+   "projIntro": "Build these projects first:",
+   "projects": [
+    "Multi-Agent Research Assistant",
+    "AI Personal Assistant with tool calling",
+    "Advanced RAG Research Platform",
+    "AI Workflow Automation System"
+   ],
+   "notes": [
+    "These roles are closely related to current remote AI engineering work. However, some positions with junior titles still ask for professional experience, so read the requirements carefully."
+   ],
+   "skills": [
+    "RAG systems",
+    "Retrieval, reranking and evaluation",
+    "AI agents",
+    "Tool calling",
+    "Multi-step workflows",
+    "Memory and APIs",
+    "Workflow automation tools"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Professional AI Engineer",
+   "stage": "Main career target",
+   "intro": [
+    "After deployment, cloud, Docker, MLOps and system design, you can target more complete engineering positions."
+   ],
+   "jobs": [
+    {
+     "title": "Junior AI Engineer",
+     "does": "Develop, integrate, test and deploy AI-powered applications.",
+     "id": "j8-1",
+     "prio": true
+    },
+    {
+     "title": "Junior LLM Engineer",
+     "does": "Develop LLM applications, RAG pipelines and model integrations.",
+     "id": "j8-2",
+     "prio": true
+    },
+    {
+     "title": "AI Application Developer",
+     "does": "Build full applications with AI models, APIs, databases and frontends.",
+     "id": "j8-3",
+     "prio": true
+    },
+    {
+     "title": "Junior Machine Learning Engineer",
+     "does": "Train, evaluate, deploy and monitor machine learning models.",
+     "id": "j8-4",
+     "prio": false
+    },
+    {
+     "title": "AI Backend Developer",
+     "does": "Build backend services and integrate AI models into production systems.",
+     "id": "j8-5",
+     "prio": false
+    },
+    {
+     "title": "Generative AI Developer",
+     "does": "Develop chatbots, agents, RAG applications and AI workflows.",
+     "id": "j8-6",
+     "prio": false
+    }
+   ],
+   "prio": [
+    "Junior AI Engineer",
+    "AI Application Developer",
+    "Junior LLM Engineer"
+   ],
+   "projIntro": "Build these final portfolio projects:",
+   "projects": [
+    "Production-ready AI SaaS application",
+    "Advanced RAG platform with evaluation and monitoring",
+    "AI Agent system with multiple tools and workflows",
+    "Full-stack AI application with authentication, database and deployment"
+   ],
+   "notes": [
+    "At this point, your portfolio should demonstrate that you can build an AI application from beginning to end—not just run a notebook."
+   ],
+   "skills": [
+    "Deployment",
+    "Cloud",
+    "Docker",
+    "MLOps",
+    "System design",
+    "Databases and frontends",
+    "Testing and monitoring"
+   ]
+  }
+ ]
+}

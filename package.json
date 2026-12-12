@@ -1,0 +1,21 @@
+{
+  "name": "ai-engineer-command-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal AI Engineer dashboard: roadmap, projects, remote jobs, daily learning, prayer tracker and screen time.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  }
+}

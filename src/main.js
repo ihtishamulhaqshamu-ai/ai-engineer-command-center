@@ -1,6 +1,7 @@
 import roadmapData from "./data/roadmap.json";
 import remoteJobsData from "./data/remote-jobs.json";
 import { supabase } from "./supabase.js";
+import { inject } from "@vercel/analytics";
 
 /*
  * AI Engineer Command Center
@@ -1141,6 +1142,9 @@ $("#nz-from").addEventListener("change",function(){nH.from=this.value;renderNama
 $("#nz-to").addEventListener("change",function(){nH.to=this.value;renderNamaz()});
 
 /* ---------- boot ---------- */
+// Initialize Vercel Web Analytics
+inject();
+
 // Dashboard initialization happens after successful login.
 window.addEventListener("hashchange",route);
 document.addEventListener("click",function(e){var g=e.target.closest("[data-go]");if(g)go(g.dataset.go)});

@@ -1,6 +1,10 @@
+import { inject } from '@vercel/analytics';
 import roadmapData from "./data/roadmap.json";
 import remoteJobsData from "./data/remote-jobs.json";
 import { supabase } from "./supabase.js";
+
+// Initialize Vercel Web Analytics
+inject();
 
 /*
  * AI Engineer Command Center
